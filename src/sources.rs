@@ -1,12 +1,24 @@
 //! The functions: what they ask the source for, and their columns.
 
 use dbdcx::Error;
+use dbdcx::arrow_array::Array;
+use dbdcx::arrow_array::cast::AsArray;
+use dbdcx::arrow_array::types::Date64Type;
 use dbdcx::functions::Metadata;
 
 use crate::features::Source;
 use crate::http::Url;
-use crate::time;
 use crate::value::{Column, Type};
+
+/// A date as `YYYY-MM-DD`; None if it is NULL.
+fn date(call: &Metadata, position: usize) -> Result<Option<String>, Error> {
+    let argument = call.constant_argument(position)?;
+    if argument.is_null(0) {
+        return Ok(None);
+    }
+    let date = argument.as_primitive::<Date64Type>().value_as_date(0);
+    Ok(Some(date.ok_or("the date is out of range")?.to_string()))
+}
 
 /// The features of a layer.
 fn layer(name: &str) -> Url {
@@ -17,15 +29,6 @@ fn layer(name: &str) -> Url {
         .with("typeNames", format!("opendata:{name}"))
         .with("outputFormat", "application/json")
         .with("srsName", "EPSG:4326")
-}
-
-fn check_date(name: &str, value: &str) -> Result<(), Error> {
-    match time::date(value) {
-        Some(_) if value.len() == 10 => Ok(()),
-        _ => Err(Error::new(format!(
-            "{name} must be a date like 2026-07-01, not '{value}'"
-        ))),
-    }
 }
 
 /// Gamma radiation at every probe, the last hour
@@ -105,9 +108,8 @@ impl Source for UvIndex {
         if let Some(station) = call.optional_string_argument(0)? {
             conditions.push(format!("station_id = '{}'", station.replace('\'', "''")));
         }
-        for (index, name, operator) in [(1, "start", ">="), (2, "end", "<=")] {
-            if let Some(date) = call.optional_string_argument(index)? {
-                check_date(name, &date)?;
+        for (index, operator) in [(1, ">="), (2, "<=")] {
+            if let Some(date) = date(call, index)? {
                 conditions.push(format!("date {operator} '{date}'"));
             }
         }

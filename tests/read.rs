@@ -233,6 +233,4 @@ fn the_uv_index_has_conditions() {
     let url = &source.requests.borrow()[1].url;
     let filter = "&CQL_FILTER=station_id%20%3D%20%27O%27%27X%27%20AND%20date%20%3C%3D%20%272026-07-03%27";
     assert!(url.ends_with(filter), "{url}");
-    let message = error("bfs_uv_index", [Argument::Null, text("July")], &source);
-    assert_eq!(message, "start must be a date like 2026-07-01, not 'July'");
 }

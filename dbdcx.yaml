@@ -32,10 +32,10 @@ functions:
         type: varchar
         optional: true
       - name: start
-        type: varchar
+        type: date
         optional: true
       - name: end
-        type: varchar
+        type: date
         optional: true
 
   - name: bfs_radon_homes

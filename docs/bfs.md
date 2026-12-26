@@ -80,8 +80,8 @@ SELECT * FROM bfs_uv_index('HP', start => '2026-07-01') LIMIT 10
 | Argument | Type | Default | |
 | --- | --- | --- | --- |
 | `station` | varchar | all stations | id of the station, e.g. HP |
-| `start` | varchar |  | first date, e.g. 2026-07-01 |
-| `end` | varchar |  | last date |
+| `start` | date |  | first date, e.g. 2026-07-01 |
+| `end` | date |  | last date |
 
 | Column | Type | |
 | --- | --- | --- |
