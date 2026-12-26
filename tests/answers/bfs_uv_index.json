@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.011,
+     47.801
+    ]
+   },
+   "properties": {
+    "id": 134645,
+    "station_id": "HP",
+    "date": "2026-07-02T00:00:00Z",
+    "mw_art": "UVI",
+    "uv_index": 9,
+    "unit": null,
+    "station_name": "Hohenpeißenberg",
+    "betreiber": "Deutscher Wetterdienst",
+    "betreiber_id": "DWD",
+    "tagesgang_url": "https://uvi.bfs.de/Tagesgrafiken/Legende/indexHP.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.011,
+     47.801
+    ]
+   },
+   "properties": {
+    "id": 134696,
+    "station_id": "HP",
+    "date": "2026-07-03T00:00:00Z",
+    "mw_art": "UVI",
+    "uv_index": 9,
+    "unit": null,
+    "station_name": "Hohenpeißenberg",
+    "betreiber": "Deutscher Wetterdienst",
+    "betreiber_id": "DWD",
+    "tagesgang_url": "https://uvi.bfs.de/Tagesgrafiken/Legende/indexHP.html"
+   }
+  }
+ ]
+}

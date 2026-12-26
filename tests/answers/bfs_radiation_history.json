@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.69,
+     49.6
+    ]
+   },
+   "properties": {
+    "id": "DEZ1022",
+    "kenn": "072351521",
+    "name": "Zerf",
+    "start_measure": "2026-12-19T11:00:00Z",
+    "end_measure": "2026-12-19T12:00:00Z",
+    "value": 0.169,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.69,
+     49.6
+    ]
+   },
+   "properties": {
+    "id": "DEZ1022",
+    "kenn": "072351521",
+    "name": "Zerf",
+    "start_measure": "2026-12-19T12:00:00Z",
+    "end_measure": "2026-12-19T13:00:00Z",
+    "value": 0.148,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  }
+ ]
+}

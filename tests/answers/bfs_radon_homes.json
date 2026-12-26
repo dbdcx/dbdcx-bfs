@@ -1,0 +1,73 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        9.41266411,
+        54.82264091
+       ],
+       [
+        9.41318188,
+        54.8212364
+       ],
+       [
+        9.41337449,
+        54.82124653
+       ],
+       [
+        9.41266411,
+        54.82264091
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "AGS": "01001000",
+    "AM": 49,
+    "GEN": "Flensburg",
+    "BEZ": "Stadt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        10.16915819,
+        54.43137671
+       ],
+       [
+        10.1695711,
+        54.43066519
+       ],
+       [
+        10.17006872,
+        54.43016273
+       ],
+       [
+        10.16915819,
+        54.43137671
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "AGS": "01002000",
+    "AM": 42,
+    "GEN": "Kiel",
+    "BEZ": "Stadt"
+   }
+  }
+ ]
+}

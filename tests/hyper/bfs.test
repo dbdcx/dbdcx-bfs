@@ -1,0 +1,20 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM bfs_radiation() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM bfs_radiation_history('072351521') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM bfs_uv_index('HP', start => '2026-07-01') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM bfs_radon_homes() LIMIT 0)
+----
+0

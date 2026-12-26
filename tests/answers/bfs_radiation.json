@@ -1,0 +1,63 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.23,
+     50.02
+    ]
+   },
+   "properties": {
+    "id": "DEZ0994",
+    "kenn": "072320641",
+    "plz": "54673",
+    "name": "Karlshausen",
+    "site_status": 1,
+    "site_status_text": "in Betrieb",
+    "kid": 4,
+    "height_above_sea": 510,
+    "start_measure": "2026-12-26T09:00:00Z",
+    "end_measure": "2026-12-26T10:00:00Z",
+    "value": 0.127,
+    "value_cosmic": 0.049,
+    "value_terrestrial": 0.077,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.37,
+     47.95
+    ]
+   },
+   "properties": {
+    "id": "DEZ1352",
+    "kenn": "084370860",
+    "plz": "88356",
+    "name": "Ostrach",
+    "site_status": 1,
+    "site_status_text": "in Betrieb",
+    "kid": 1,
+    "height_above_sea": 650,
+    "start_measure": "2026-12-26T09:00:00Z",
+    "end_measure": "2026-12-26T10:00:00Z",
+    "value": 0.102,
+    "value_cosmic": 0.051,
+    "value_terrestrial": 0.051,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  }
+ ]
+}

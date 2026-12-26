@@ -1,0 +1,78 @@
+name: bfs
+title: "BfS: Radiation and UV in Germany"
+description: >
+  The gamma radiation at the probes of the Bundesamt für Strahlenschutz, the UV index, and radon in homes.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: bfs_radiation
+    kind: table
+    description: "Gamma radiation at every probe, the last hour."
+    parameters: []
+
+  - name: bfs_radiation_history
+    kind: table
+    description: "Gamma radiation at a probe: hours of the last week, or days of the last year."
+    parameters:
+      - name: station
+        type: varchar
+      - name: resolution
+        type: varchar
+        optional: true
+
+  - name: bfs_uv_index
+    kind: table
+    description: "Highest UV index of each day at the stations, since 1996."
+    parameters:
+      - name: station
+        type: varchar
+        optional: true
+      - name: start
+        type: varchar
+        optional: true
+      - name: end
+        type: varchar
+        optional: true
+
+  - name: bfs_radon_homes
+    kind: table
+    description: "Radon in homes by municipality."
+    parameters: []
+
+examples:
+  - title: "Gamma radiation at every probe, the last hour"
+    description: The first 10 rows.
+    function: bfs_radiation
+    statements:
+      - |
+        SELECT *
+        FROM bfs_radiation()
+        LIMIT 10
+  - title: "Gamma radiation at a probe: hours of the last week, or days of the last year"
+    description: The first 10 rows.
+    function: bfs_radiation_history
+    statements:
+      - |
+        SELECT *
+        FROM bfs_radiation_history('072351521')
+        LIMIT 10
+  - title: "Highest UV index of each day at the stations, since 1996"
+    description: The first 10 rows.
+    function: bfs_uv_index
+    statements:
+      - |
+        SELECT *
+        FROM bfs_uv_index('HP', start => '2026-07-01')
+        LIMIT 10
+  - title: "Radon in homes by municipality"
+    description: The first 10 rows.
+    function: bfs_radon_homes
+    statements:
+      - |
+        SELECT *
+        FROM bfs_radon_homes()
+        LIMIT 10
