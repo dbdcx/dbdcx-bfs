@@ -2,7 +2,7 @@ name: bfs
 title: "BfS: Radiation and UV in Germany"
 description: >
   The gamma radiation at the probes of the Bundesamt für Strahlenschutz, the UV index, and radon in homes.
-version: 0.0.2
+version: 0.0.3
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
